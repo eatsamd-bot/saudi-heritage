@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="موقع تعريفي بالتراث السعودي ومناطق المملكة وعاداتها وحرفها الشعبية.">
+<title>عبق التراث السعودي</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;600;700;800&display=swap');
+:root{--green:#183f35;--deep:#102e28;--gold:#c69a54;--sand:#f3eadb;--cream:#fbf8f1;--ink:#25332d;--muted:#68756d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Tajawal',Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.topbar{background:var(--deep);color:#f7eedf;padding:9px 5%;font-size:.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:10;background:#fbf8f1ed;backdrop-filter:blur(12px);border-bottom:1px solid #e8dfd0}
+.nav{max-width:1180px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--green);font-weight:800;font-size:1.2rem}.brand-mark{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:1.3rem}
+nav{display:flex;gap:22px;align-items:center;flex-wrap:wrap;font-weight:600;font-size:.95rem}nav a:hover{color:#a67532}
+.menu-btn{display:none;border:1px solid #d7c8b2;background:transparent;border-radius:10px;padding:7px 12px;font:inherit}
+.hero{background:linear-gradient(110deg,#102e28ed,#183f35d9),repeating-linear-gradient(45deg,#ffffff0a 0 2px,transparent 2px 14px);color:#fff;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;inset:0 52% 0 0;opacity:.14;background:repeating-linear-gradient(135deg,transparent 0 22px,#e3bd7a 23px 25px,transparent 26px 48px);pointer-events:none}
+.hero-inner{max-width:1180px;margin:auto;padding:82px 24px 88px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:#e4c48d;font-weight:700;letter-spacing:.04em}.hero h1{font-family:'Amiri',serif;font-size:clamp(2.7rem,6vw,5rem);line-height:1.22;margin:12px 0 18px}.hero p{font-size:1.13rem;color:#e8e8dc;max-width:620px;margin:0 0 28px}
+.btn{display:inline-block;background:var(--gold);color:#1b2d25;padding:11px 24px;border-radius:999px;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.hero-art{min-height:310px;border:1px solid #d5b77c88;border-radius:48% 48% 18px 18px;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#d3ae6a33,transparent 52%),linear-gradient(145deg,#ffffff0c,#00000020);position:relative}
+.hero-art .sun{width:150px;height:150px;border-radius:50%;background:linear-gradient(145deg,#e5c88e,#a77b3e);box-shadow:0 0 0 18px #d8b87920,0 0 0 38px #d8b87912}
+.hero-art .silhouette{position:absolute;bottom:0;width:78%;height:48%;background:#0c2822;clip-path:polygon(0 100%,0 55%,10% 55%,10% 35%,20% 35%,20% 18%,34% 18%,34% 0,48% 0,48% 28%,62% 28%,62% 12%,76% 12%,76% 43%,90% 43%,90% 60%,100% 60%,100% 100%)}
+.section{max-width:1180px;margin:auto;padding:74px 24px}.section-head{text-align:center;max-width:720px;margin:0 auto 36px}.kicker{color:#a67532;font-weight:800}.section h2{font-family:'Amiri',serif;color:var(--green);font-size:2.45rem;margin:4px 0 8px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid #eee4d5;border-radius:18px;overflow:hidden;box-shadow:0 10px 28px #34220c0a;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px #34220c14}
+.card-art{height:175px;display:grid;place-items:center;font-size:4.3rem;color:#fff;position:relative;overflow:hidden}.card-art:before{content:"";position:absolute;width:180px;height:180px;border:1px solid #ffffff55;transform:rotate(45deg);border-radius:28px}.art1{background:linear-gradient(135deg,#9a6741,#d3a66b)}.art2{background:linear-gradient(135deg,#376a63,#9caa84)}.art3{background:linear-gradient(135deg,#6c5145,#b58b65)}.art4{background:linear-gradient(135deg,#9d7a43,#d5bd86)}.art5{background:linear-gradient(135deg,#405d73,#91a7aa)}.art6{background:linear-gradient(135deg,#6b6b49,#b5a16b)}
+.card-body{padding:20px}.card h3{color:var(--green);font-size:1.25rem;margin:0 0 7px}.card p{margin:0;color:var(--muted)}
+.feature{background:var(--sand)}.feature-grid{max-width:1180px;margin:auto;padding:68px 24px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+.pattern-panel{min-height:330px;border-radius:24px;background:var(--green);display:grid;place-items:center;position:relative;overflow:hidden;color:#e8c98e}
+.pattern-panel:before,.pattern-panel:after{content:"";position:absolute;width:240px;height:240px;border:2px solid #d7b77866;transform:rotate(45deg);border-radius:35px}.pattern-panel:after{width:170px;height:170px}.pattern-panel span{font-size:6rem;z-index:1}
+.feature h2{font-family:'Amiri',serif;color:var(--green);font-size:2.4rem;line-height:1.35;margin:0 0 14px}.feature p{color:#58645c}
+.pill-list{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid #c9b58f;border-radius:99px;padding:5px 13px;color:#685334;font-size:.92rem}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}.time-item{border-top:3px solid var(--gold);padding:17px 14px;background:#fff;border-radius:0 0 12px 12px}.time-item strong{display:block;color:var(--green);font-size:1.08rem}.time-item span{font-size:.94rem;color:var(--muted)}
+.quote{background:var(--deep);color:#f8f0e3;text-align:center;padding:54px 24px}.quote p{font-family:'Amiri',serif;font-size:1.8rem;max-width:850px;margin:0 auto 10px}.quote small{color:#d7bd8e}
+footer{background:#0b211c;color:#e9e2d6;padding:34px 22px;text-align:center}footer .credit{font-size:1.02rem;color:#e5c68e;font-weight:700;margin:7px 0}footer p{margin:4px;color:#c2c8bd;font-size:.92rem}
+.backtop{position:fixed;bottom:18px;left:18px;background:var(--gold);color:#132c25;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;box-shadow:0 5px 16px #0002}
+@media(max-width:800px){.hero-inner,.feature-grid{grid-template-columns:1fr}.hero-art{min-height:240px}.cards{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(2,1fr)}nav{gap:12px}}
+@media(max-width:570px){.menu-btn{display:block}nav{display:none;position:absolute;top:68px;right:0;left:0;background:var(--cream);padding:18px 24px;border-bottom:1px solid #e8dfd0;flex-direction:column;align-items:stretch}nav.open{display:flex}.cards{grid-template-columns:1fr}.hero-inner{padding:58px 22px}.section{padding:55px 20px}.timeline{grid-template-columns:1fr 1fr}.topbar{justify-content:center;text-align:center}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>المملكة العربية السعودية</span><span>أصالة الماضي… وإلهام الحاضر</span></div>
+<header><div class="nav">
+<a class="brand" href="#home"><span class="brand-mark">ن</span><span>عبق التراث السعودي</span></a>
+<button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+<nav id="nav"><a href="#about">عن التراث</a><a href="#regions">مناطق المملكة</a><a href="#customs">العادات والتقاليد</a><a href="#crafts">الحرف والأزياء</a><a href="#heritage">الموروث الوطني</a></nav>
+</div></header>
+<main id="home">
+<section class="hero"><div class="hero-inner">
+<div><div class="eyebrow">حكاية وطن وهوية أجيال</div><h1>التراث السعودي<br>ذاكرةٌ لا تغيب</h1><p>رحلة بين تفاصيل الماضي الجميل؛ نتعرّف فيها على العادات الأصيلة، والحرف اليدوية، والأزياء الشعبية، والتنوّع الثقافي الذي يميّز مناطق المملكة العربية السعودية.</p><a class="btn" href="#about">ابدأ الرحلة</a></div>
+<div class="hero-art" aria-label="رسم زخرفي مستوحى من العمارة التراثية"><div class="sun"></div><div class="silhouette"></div></div>
+</div></section>
+<section class="section" id="about"><div class="section-head"><div class="kicker">جذور راسخة</div><h2>ما هو التراث السعودي؟</h2><p>هو كل ما ورثه المجتمع السعودي من الأجداد من عادات ومعارف وفنون ومظاهر حياة، وما زال حاضرًا في هويتنا حتى اليوم.</p></div>
+<div class="cards">
+<article class="card"><div class="card-art art1">🏛️</div><div class="card-body"><h3>تراث مادي</h3><p>يشمل المباني التاريخية والقصور والأسواق القديمة والأدوات والأزياء والمقتنيات التي تحكي أسلوب الحياة قديمًا.</p></div></article>
+<article class="card"><div class="card-art art2">🎶</div><div class="card-body"><h3>تراث غير مادي</h3><p>يشمل الفنون الشعبية والأهازيج والروايات الشفهية والعادات الاجتماعية والمعارف التي تنتقل بين الأجيال.</p></div></article>
+<article class="card"><div class="card-art art3">🌴</div><div class="card-body"><h3>هوية وانتماء</h3><p>يعزّز معرفة الأجيال بتاريخ وطنهم، ويُبرز قيم الكرم والتعاون والشجاعة والاعتزاز بالجذور.</p></div></article>
+</div></section>
+<section class="feature" id="regions"><div class="feature-grid">
+<div class="pattern-panel"><span>🇸🇦</span></div>
+<div><div class="kicker">تنوع يثري الحكاية</div><h2>تراث متنوع من منطقة إلى أخرى</h2><p>تتميّز المملكة باتساع مساحتها وتنوّع بيئاتها، لذلك تتعدد أنماط البناء والملابس والأطعمة والفنون الشعبية من منطقة إلى أخرى، مع اجتماعها في هوية وطنية واحدة.</p>
+<div class="pill-list"><span class="pill">المنطقة الوسطى</span><span class="pill">المنطقة الغربية</span><span class="pill">المنطقة الشرقية</span><span class="pill">المنطقة الجنوبية</span><span class="pill">المنطقة الشمالية</span></div></div>
+</div></section>
+<section class="section" id="customs"><div class="section-head"><div class="kicker">قيم متوارثة</div><h2>العادات والتقاليد السعودية</h2><p>تُظهر العادات الاجتماعية روح المجتمع السعودي واعتزازه بالضيافة والتواصل وصلة الرحم.</p></div>
+<div class="cards">
+<article class="card"><div class="card-art art4">☕</div><div class="card-body"><h3>القهوة السعودية</h3><p>رمز للكرم وحسن الضيافة، وتُقدّم غالبًا مع التمر في المجالس والمناسبات.</p></div></article>
+<article class="card"><div class="card-art art2">🤝</div><div class="card-body"><h3>إكرام الضيف</h3><p>من القيم الأصيلة، ويظهر في الترحيب بالزائر وتقديم الطعام والاهتمام براحة الضيف.</p></div></article>
+<article class="card"><div class="card-art art5">🎉</div><div class="card-body"><h3>المناسبات والأعياد</h3><p>تجتمع العائلات في الأعياد والأفراح، وتتبادل التهاني وتُحيي بعض الفنون والأهازيج الشعبية.</p></div></article>
+</div></section>
+<section class="section" id="crafts"><div class="section-head"><div class="kicker">مهارة وإبداع</div><h2>الحرف اليدوية والأزياء الشعبية</h2><p>تعكس الحرف والأزياء خبرات الأجداد وارتباط الإنسان ببيئته وموارده المحلية.</p></div>
+<div class="cards">
+<article class="card"><div class="card-art art3">🧶</div><div class="card-body"><h3>السدو والنسيج</h3><p>حرفة تقليدية لصناعة المنسوجات ذات النقوش الهندسية، واستُخدمت في مستلزمات الحياة اليومية.</p></div></article>
+<article class="card"><div class="card-art art6">🏺</div><div class="card-body"><h3>الفخار والخزف</h3><p>تشكيل الطين لصناعة الأواني والأدوات، وهي حرفة ارتبطت بالاستفادة من المواد المتاحة محليًا.</p></div></article>
+<article class="card"><div class="card-art art1">👘</div><div class="card-body"><h3>الأزياء التقليدية</h3><p>تتنوع الأزياء بحسب المناطق والمناسبات، ومن أشهرها الثوب والعباءة والملابس المطرزة محليًا.</p></div></article>
+</div></section>
+<section class="feature" id="heritage"><div class="feature-grid">
+<div><div class="kicker">شواهد من التاريخ</div><h2>معالم تحافظ على ذاكرة المكان</h2><p>تضم المملكة مواقع تاريخية وقرى تراثية وأسواقًا قديمة، تمثل صفحات مهمة من تاريخها الحضاري. ومن أمثلتها الدرعية التاريخية، وجدة التاريخية، والقصور والقرى الطينية في مناطق مختلفة.</p><p>وتسهم العناية بهذه المواقع في حفظها وتعريف الزوار والأجيال الجديدة بقيمتها.</p></div>
+<div class="pattern-panel"><span>🏘️</span></div>
+</div></section>
+<section class="section"><div class="section-head"><div class="kicker">من الماضي إلى المستقبل</div><h2>كيف نحافظ على تراثنا؟</h2><p>حماية التراث مسؤولية مشتركة تبدأ بالمعرفة والاهتمام وتمتد إلى المشاركة في حفظه.</p></div>
+<div class="timeline">
+<div class="time-item"><strong>نتعلّم</strong><span>نقرأ عن تاريخ مناطق المملكة ومعالمها.</span></div>
+<div class="time-item"><strong>نوثّق</strong><span>نسجل قصص كبار السن والصور والموروثات.</span></div>
+<div class="time-item"><strong>نشارك</strong><span>نزور المتاحف والفعاليات التراثية.</span></div>
+<div class="time-item"><strong>نورّث</strong><span>ننقل العادات والقيم الجميلة للأجيال.</span></div>
+</div></section>
+<section class="quote"><p>«تراثنا ليس حكاية من الماضي فحسب، بل هو جزء من هويتنا وجسر يصل الأجيال»</p><small>اعتزازنا بتراثنا… اعتزازنا بوطننا</small></section>
+</main>
+<footer><div>عبق التراث السعودي</div><div class="credit">عمل الطالبة: مريم زيد السويلم</div><p>تحت إشراف الأستاذة: حوراء الوصيعبي</p><p>مشروع تعريفي بالتراث والثقافة في المملكة العربية السعودية</p></footer>
+<a class="backtop" href="#home" aria-label="العودة للأعلى">↑</a>
+<script>
+const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body></html>
